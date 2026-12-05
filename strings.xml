@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">A4 Colouring Pages</string>
+    <string name="subtitle_home">Link photo folders or pick from Google Photos to generate bold, high-res A4 colouring pages offline.</string>
+    <string name="btn_link_folder">Link Device Folder</string>
+    <string name="btn_pick_google_photos">Pick from Google Photos</string>
+    <string name="btn_take_photo">Camera</string>
+    <string name="empty_collections">No linked folders yet.\n\nTap "Pick from Google Photos" to select photos from a Google Photos album, or "Link Device Folder" to connect a folder on your device.</string>
+</resources>
